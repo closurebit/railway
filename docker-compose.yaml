@@ -1,0 +1,22 @@
+
+services:
+  postgres:
+    image: postgres:17
+    container_name: postgres
+    ports:
+      - "5435:5432"
+    environment:
+      - POSTGRES_USER=user
+      - POSTGRES_PASSWORD=12345
+      - POSTGRES_DB=db
+    volumes:
+      - image_archive_data:/var/lib/postgresql/data
+    restart: always
+    networks:
+      - interview-network
+volumes:
+  image_archive_data:
+
+networks:
+  interview-network:
+    driver: bridge

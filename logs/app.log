@@ -1,0 +1,969 @@
+2026-04-02 20:01:01 [main] [34mINFO [0;39m c.c.interview.ClientApplication - Starting ClientApplication using Java 21.0.9 with PID 16116 (D:\java_projects\work\railway_http\railway\interview\interview\target\classes started by ilyag in D:\java_projects\work\railway_http\railway\interview\interview)
+2026-04-02 20:01:01 [main] [34mINFO [0;39m c.c.interview.ClientApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-02 20:01:10 [vaadin-dev-server-1] [31mWARN [0;39m c.v.f.s.frontend.TaskUpdateImports - Use the './' prefix for files in the 'D:\java_projects\work\railway_http\railway\interview\interview\.\src\main\frontend' folder: 'css/styles.css', please update your annotations.
+2026-04-02 20:01:11 [main] [31mWARN [0;39m org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-02 20:01:14 [main] [31mWARN [0;39m o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-02 20:01:19 [main] [34mINFO [0;39m c.c.interview.ClientApplication - Started ClientApplication in 18.238 seconds (process running for 18.842)
+2026-04-02 20:08:14 [Thread-10] [31mWARN [0;39m o.s.j.c.CachingConnectionFactory - Could not close shared JMS Connection
+jakarta.jms.JMSException: AMQ219016: Connection failure detected. Unblocking a blocking call that will never get a response
+	at org.apache.activemq.artemis.core.protocol.core.impl.ChannelImpl.sendBlocking(ChannelImpl.java:562)
+	at org.apache.activemq.artemis.core.protocol.core.impl.ChannelImpl.sendBlocking(ChannelImpl.java:464)
+	at org.apache.activemq.artemis.core.protocol.core.impl.ChannelImpl.sendBlocking(ChannelImpl.java:456)
+	at org.apache.activemq.artemis.core.protocol.core.impl.ActiveMQSessionContext.sessionStop(ActiveMQSessionContext.java:501)
+	at org.apache.activemq.artemis.core.client.impl.ClientSessionImpl.stop(ClientSessionImpl.java:1037)
+	at org.apache.activemq.artemis.core.client.impl.ClientSessionImpl.stop(ClientSessionImpl.java:1026)
+	at org.apache.activemq.artemis.jms.client.ActiveMQSession.stop(ActiveMQSession.java:1385)
+	at org.apache.activemq.artemis.jms.client.ActiveMQConnection.stop(ActiveMQConnection.java:320)
+	at org.springframework.jms.connection.SingleConnectionFactory.closeConnection(SingleConnectionFactory.java:580)
+	at org.springframework.jms.connection.SingleConnectionFactory.resetConnection(SingleConnectionFactory.java:560)
+	at org.springframework.jms.connection.CachingConnectionFactory.resetConnection(CachingConnectionFactory.java:234)
+	at org.springframework.jms.connection.SingleConnectionFactory.onException(SingleConnectionFactory.java:356)
+	at org.springframework.jms.connection.SingleConnectionFactory$AggregatedExceptionListener.onException(SingleConnectionFactory.java:826)
+	at org.apache.activemq.artemis.jms.client.ActiveMQConnection$JMSFailureListener.lambda$connectionFailed$0(ActiveMQConnection.java:709)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.apache.activemq.artemis.api.core.ActiveMQUnBlockedException: AMQ219016: Connection failure detected. Unblocking a blocking call that will never get a response
+	... 15 common frames omitted
+Caused by: org.apache.activemq.artemis.api.core.ActiveMQNotConnectedException: AMQ219010: Connection is destroyed
+	at org.apache.activemq.artemis.core.protocol.core.impl.ChannelImpl.sendBlocking(ChannelImpl.java:561)
+	... 14 common frames omitted
+2026-04-02 20:08:14 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [31mWARN [0;39m o.s.j.l.DefaultMessageListenerContainer - Setup of JMS message listener invoker failed for destination 'object-transmit-queue' - trying to recover. Cause: Session is closed
+2026-04-02 20:08:15 [HikariPool-1:housekeeper] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@686864d0 (Соединение уже было закрыто). Possibly consider using a shorter maxLifetime value.
+2026-04-02 20:08:16 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=0, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:08:23 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=1, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:08:26 [HikariPool-1:housekeeper] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@66d28c0d (Соединение уже было закрыто). Possibly consider using a shorter maxLifetime value.
+2026-04-02 20:08:28 [HikariPool-1:housekeeper] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@324c2784 (Соединение уже было закрыто). Possibly consider using a shorter maxLifetime value.
+2026-04-02 20:08:30 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=2, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:08:37 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=3, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:08:38 [HikariPool-1:housekeeper] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@46f32d95 (Соединение уже было закрыто). Possibly consider using a shorter maxLifetime value.
+2026-04-02 20:08:41 [HikariPool-1:housekeeper] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@12ea53f (Соединение уже было закрыто). Possibly consider using a shorter maxLifetime value.
+2026-04-02 20:08:44 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=4, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:08:49 [HikariPool-1:housekeeper] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@520dd299 (Соединение уже было закрыто). Possibly consider using a shorter maxLifetime value.
+2026-04-02 20:08:50 [HikariPool-1:housekeeper] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@224c9ea0 (Соединение уже было закрыто). Possibly consider using a shorter maxLifetime value.
+2026-04-02 20:08:51 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=5, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:08:58 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=6, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:09:03 [HikariPool-1:housekeeper] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@563fd08b (Соединение уже было закрыто). Possibly consider using a shorter maxLifetime value.
+2026-04-02 20:09:05 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=7, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:09:12 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=8, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:09:19 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=9, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:09:27 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=10, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:09:30 [HikariPool-1:housekeeper] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@9228dd6 (Соединение уже было закрыто). Possibly consider using a shorter maxLifetime value.
+2026-04-02 20:09:34 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=11, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:09:41 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=12, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:09:48 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=13, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:09:48 [HikariPool-1:housekeeper] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@67ce8124 (Соединение уже было закрыто). Possibly consider using a shorter maxLifetime value.
+2026-04-02 20:09:51 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (e33e09c5-e00f-4c0b-a948-262c8fad75d1)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:09:55 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=14, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:10:02 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=15, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:10:09 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=16, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:10:16 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=17, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:10:23 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=18, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:10:30 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=19, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:10:37 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=20, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:10:44 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=21, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:10:51 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=22, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:10:56 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (b92ca2df-522c-448a-9610-313775e6fc4f)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:10:58 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=23, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:11:05 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=24, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:11:12 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=25, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:11:19 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=26, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:11:26 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=27, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:11:33 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=28, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:11:40 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=29, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:11:47 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=30, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:11:54 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=31, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:12:01 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=32, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:12:01 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (1eecd1b4-b12d-42fd-9b0e-82d6097bc3d4)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:12:08 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=33, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:12:15 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=34, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:12:22 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=35, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:12:29 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=36, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:12:36 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=37, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:12:43 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=38, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:12:51 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=39, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:12:58 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=40, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:13:05 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=41, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:13:07 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (701104da-5ac3-4faa-b3ad-07d055f01d15)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:13:12 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=42, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:13:19 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=43, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:13:26 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=44, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:13:33 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=45, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:13:40 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=46, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:13:47 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=47, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:13:54 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=48, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:14:01 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=49, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:14:08 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=50, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:14:12 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (76b087ed-b045-4bc5-af85-df0f05901dd4)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:14:15 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=51, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:14:22 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=52, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:14:29 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=53, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:14:36 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=54, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:14:43 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=55, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:14:50 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=56, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:14:57 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=57, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:15:04 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=58, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:15:11 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=59, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:15:17 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (8ba32a2b-1e2f-492d-967a-5aab3438b356)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:15:18 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=60, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:15:25 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=61, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:15:32 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=62, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:15:39 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=63, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:15:46 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=64, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:15:53 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=65, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:16:00 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=66, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:16:07 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=67, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:16:14 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=68, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:16:21 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=69, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:16:22 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (d5dd68d6-bf11-4694-bb5e-bb52b6324156)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:16:28 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=70, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:16:35 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=71, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:16:43 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=72, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:16:50 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=73, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:16:57 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=74, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:17:04 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=75, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:17:11 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=76, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:17:18 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=77, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:17:25 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=78, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:17:28 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (6fbe3339-c43d-4dff-be77-8cc73af882c6)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:17:32 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=79, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:17:39 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=80, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:17:46 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=81, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:17:53 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=82, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:18:00 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=83, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:18:07 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=84, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:18:14 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=85, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:18:21 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=86, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:18:28 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=87, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:18:33 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (40b9a604-9421-4b55-8e33-dc808a98fa26)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:18:35 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=88, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:18:42 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=89, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:18:49 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=90, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:18:56 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=91, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:19:03 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=92, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:19:10 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=93, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:19:17 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=94, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:19:24 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=95, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:19:31 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=96, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:19:38 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (a1ac9a4b-a0c9-4e4f-9939-5ee871c12efc)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:19:38 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=97, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:19:45 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=98, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:19:52 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=99, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:19:59 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=100, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:20:06 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=101, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:20:13 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=102, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:20:20 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=103, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:20:27 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=104, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:20:34 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=105, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:20:41 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=106, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:20:43 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (ee3f708d-ac71-44ba-be5c-8fba2ac12f73)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:20:48 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=107, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:20:56 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=108, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:21:03 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=109, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:21:10 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=110, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:21:17 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=111, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:21:24 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=112, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:21:31 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=113, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:21:38 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=114, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:21:45 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=115, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:21:49 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (f715b8b7-ca0d-4f19-897e-f7b22542532d)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:21:52 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=116, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:21:59 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=117, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:22:06 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=118, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:22:13 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=119, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:22:20 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=120, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:22:27 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=121, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:22:34 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=122, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:22:41 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=123, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:22:48 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=124, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:22:54 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (1aaa3743-1133-442a-9942-918206d201e4)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:22:55 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=125, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:23:02 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=126, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:23:09 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=127, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:23:16 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=128, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:23:23 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=129, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:23:30 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=130, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:23:37 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=131, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:23:44 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=132, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:23:51 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=133, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:23:58 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=134, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:23:59 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (e604e3a0-7bee-4225-b9c8-3cbf8c16c32a)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:24:05 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=135, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:24:12 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=136, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:24:19 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=137, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:24:26 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=138, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:24:33 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=139, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:24:41 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=140, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:24:48 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=141, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:24:55 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=142, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:25:02 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=143, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:25:04 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (3571df4c-433f-478f-92b0-6019a70d4fbd)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:25:09 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=144, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:25:16 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=145, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:25:23 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=146, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:25:30 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=147, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:25:37 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=148, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:25:44 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=149, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:25:51 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=150, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:25:58 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=151, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:26:05 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=152, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:26:10 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (b26717fa-2280-49e3-9241-195dcb6610f2)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:26:12 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=153, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:26:19 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=154, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:26:26 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=155, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:26:33 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=156, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:26:40 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=157, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:26:47 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=158, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:26:54 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=159, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:27:01 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=160, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:27:08 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=161, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:27:15 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (b8b79b09-1c98-4ca1-9bc0-ea2fffc9bde4)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:27:15 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=162, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:27:22 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=163, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:27:29 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=164, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:27:36 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=165, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:27:43 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=166, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:27:50 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=167, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:27:57 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=168, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:28:04 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=169, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:28:11 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=170, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:28:18 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=171, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:28:20 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (c13904b1-ff84-45dc-95ba-3d12ee786135)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:28:25 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=172, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:28:32 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=173, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:28:39 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=174, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:28:46 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=175, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:28:53 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=176, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:29:00 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=177, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:29:08 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=178, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:29:15 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=179, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:29:22 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=180, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:29:25 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (b4302610-f934-4b02-9ba4-5dcd72d36c0f)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:29:29 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=181, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:29:36 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=182, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:29:43 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=183, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:29:50 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=184, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:29:57 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=185, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:30:04 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=186, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:30:11 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=187, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:30:18 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=188, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:30:25 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=189, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:30:30 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (bccca492-bf1c-442f-9d02-946516d5def4)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:30:32 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=190, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:30:39 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=191, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:30:46 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=192, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:30:53 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=193, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:31:00 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=194, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:31:07 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=195, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:31:14 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=196, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:31:21 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=197, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:31:28 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=198, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:31:35 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=199, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:31:36 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (af5c0832-e3dd-4e6b-9e30-18bff1e62e34)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:31:42 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=200, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:31:49 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=201, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:31:56 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=202, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:32:03 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=203, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:32:10 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=204, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:32:17 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=205, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:32:24 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=206, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:32:31 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=207, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:32:39 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=208, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:32:41 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (0a4be59d-8420-47c7-a040-f6c2ed2d9eae)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:32:46 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=209, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:32:53 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=210, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:33:00 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=211, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:33:07 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=212, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:33:14 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=213, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:33:21 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=214, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:33:28 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=215, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:33:35 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=216, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:33:42 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=217, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:33:46 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (48dd796c-1450-41bc-be3e-5767bc0e1588)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:33:49 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=218, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:33:56 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=219, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:34:03 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=220, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:34:10 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=221, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:34:17 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=222, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:34:24 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=223, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:34:31 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=224, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:34:38 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=225, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:34:45 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=226, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:34:51 [HikariPool-1:connection-adder] [31mWARN [0;39m com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (4022fbaa-199a-4a3c-bfe5-da7029fd706a)
+org.postgresql.util.PSQLException: Подсоединение по адресу localhost:5435 отклонено. Проверьте что хост и порт указаны правильно и что postmaster принимает TCP/IP-подсоединения.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:373)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:690)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 14 common frames omitted
+2026-04-02 20:34:52 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=227, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:34:59 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=228, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:35:06 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=229, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:35:13 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=230, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:35:20 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=231, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:35:27 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=232, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
+2026-04-02 20:35:34 [org.springframework.jms.JmsListenerEndpointContainer#0-1] [1;31mERROR[0;39m o.s.j.l.DefaultMessageListenerContainer - Could not refresh JMS Connection for destination 'object-transmit-queue' - retrying using FixedBackOff{interval=5000, currentAttempts=233, maxAttempts=unlimited}. Cause: Failed to create session factory; nested exception is ActiveMQNotConnectedException[errorType=NOT_CONNECTED message=AMQ219007: Cannot connect to server(s). Tried with all available servers.]
